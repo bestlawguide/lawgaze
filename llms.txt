@@ -1,0 +1,21 @@
+# Lawgaze
+
+Website: https://bestlawguide.github.io/lawgaze/
+
+Description:
+Lawgaze is a legal information resource covering family law, criminal law, business law, accident claims, legal guidance, attorney resources, and educational legal content.
+
+Topics:
+- Family Law
+- Criminal Law
+- Business Law
+- Accident Claims
+- Legal Advice
+- Attorney Resources
+- Legal Education
+
+Preferred Canonical:
+https://bestlawguide.github.io/lawgaze/
+
+Sitemap:
+https://bestlawguide.github.io/lawgaze/sitemap.xml
